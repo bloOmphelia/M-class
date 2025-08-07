@@ -138,7 +138,7 @@ setActivities(merged);
         <div data-aos="fade-up" data-aos-delay="100" className={`${cardStyle} relative overflow-hidden`}>
           <div className={gradientCircle} />
           <div className="flex items-center space-x-4 relative z-10">
-            {iconStyle('bg-[#DBEDF1]', 'text-orange-700', ClipboardList)}
+            {iconStyle('bg-orange-100', 'text-orange-700', ClipboardList)}
             <div>
               <p className="text-sm text-gray-500">Total Tugas</p>
               <h2 className="text-3xl font-bold text-[#082846]">{totalTasks}</h2>
@@ -149,7 +149,7 @@ setActivities(merged);
         <div data-aos="fade-up" data-aos-delay="200" className={`${cardStyle} relative overflow-hidden`}>
           <div className={gradientCircle} />
           <div className="flex items-center space-x-4 relative z-10">
-            {iconStyle('bg-[#DBEDF1]', 'text-green-700', CheckCircle)}
+            {iconStyle('bg-green-100', 'text-green-700', CheckCircle)}
             <div>
               <p className="text-sm text-gray-500">Tugas Selesai</p>
               <h2 className="text-3xl font-bold text-[#082846]">{completedTasks}</h2>
@@ -160,7 +160,7 @@ setActivities(merged);
         <div data-aos="fade-up" data-aos-delay="300" className={`${cardStyle} relative overflow-hidden`}>
           <div className={gradientCircle} />
           <div className="flex items-center space-x-4 relative z-10">
-            {iconStyle('bg-[#DBEDF1]', 'text-red-700', AlertCircle)}
+            {iconStyle('bg-red-100', 'text-red-700', AlertCircle)}
             <div>
               <p className="text-sm text-gray-500">Tugas Belum Selesai</p>
               <h2 className="text-3xl font-bold text-[#082846]">{inCompletedTasks}</h2>
